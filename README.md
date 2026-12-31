@@ -2,7 +2,7 @@
 
 *[Español](README.es.md)*
 
-**[Download](../../releases/latest)**
+**[Download](../../releases/latest)** · [All my GTA V mods](https://linxklawyt.github.io/klaw-gta-mods/)
 
 Raises the highest id of the tuning kits (`carcols`) that GTA V Legacy accepts, from 1024 to 65535. For added cars that have no tuning parts, or that use ids of 1024 or more. Rewritten from [ModkitLimitAdjusterEnhanced](https://github.com/Chiheb-Bacha/ModkitLimitAdjusterEnhanced).
 

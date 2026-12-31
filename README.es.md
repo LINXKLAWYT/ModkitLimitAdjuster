@@ -2,7 +2,7 @@
 
 *[English](README.md)*
 
-**[Descargar](../../releases/latest)**
+**[Descargar](../../releases/latest)** · [Todos mis mods de GTA V](https://linxklawyt.github.io/klaw-gta-mods/)
 
 Sube el número más alto de los kits de tuning (`carcols`) que acepta GTA V Legacy, de 1024 a 65535. Para coches añadidos que no tienen piezas de tuning, o que usan números de 1024 o más. Reescrito a partir de [ModkitLimitAdjusterEnhanced](https://github.com/Chiheb-Bacha/ModkitLimitAdjusterEnhanced).
 
